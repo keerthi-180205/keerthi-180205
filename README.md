@@ -1,3 +1,4 @@
+give updated readme
 <!-- ============ HEADER ============ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Keerthi%20N&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20ML%20Engineer%20%7C%20LLMs%20%7C%20RAG%20%7C%20Data%20Science&descAlignY=58&descSize=18" />
@@ -41,9 +42,7 @@ class Keerthi:
   <a href="https://github.com/keerthi-180205/neuroshell">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=keerthi-180205&repo=neuroshell&theme=tokyonight&hide_border=true" />
   </a>
-  <a href="https://github.com/keerthi-180205/evallens">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=keerthi-180205&repo=evallens&theme=tokyonight&hide_border=true" />
-  </a>
+  <!-- Add the EvalLens card here once the evallens repo exists on GitHub -->
 </p>
 
 ### 🧠 [NeuroShell](https://github.com/keerthi-180205/neuroshell) — Linux-first personal AI assistant
