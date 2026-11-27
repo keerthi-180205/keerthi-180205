@@ -1,113 +1,153 @@
-<div align="center">
-
-# Hi 👋, I'm Keerthi N
-
-### Data Science & ML Developer | Building Real-World AI Systems | Open Source Contributor
-
-<img src="https://komarev.com/ghpvc/?username=keerthi-180205&label=Profile%20views&color=0e75b6&style=flat" />
-
-</div>
-
-<br>
-
-## 🚀 About Me
-
-- 🔭 I build **AI-powered and data-driven systems** to solve real-world problems
-- 🤖 Currently building **NeuroShell** (a Linux-first personal AI assistant) and an **end-to-end real estate ML platform**
-- 📊 Strong focus on **Machine Learning, Data Science & System Design**
-- 🌱 Continuously improving in **Deep Learning & Scalable AI Systems**
-- 🤝 Looking to contribute to **Open Source (SSOC, ML projects)**
-
-<br>
-
-## 📄 Resume
+<!-- ============ HEADER ============ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Keerthi%20N&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20ML%20Engineer%20%7C%20LLMs%20%7C%20RAG%20%7C%20Data%20Science&descAlignY=58&descSize=18" />
+</p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/keerthi-180205/resume/main/Keerthi_N_Resume.pdf">
-    <img src="https://img.shields.io/badge/View%20Resume-Click%20Here-blue?style=for-the-badge&logo=readdotcv&logoColor=white" />
+  <a href="https://github.com/keerthi-180205">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=I+build+AI+systems+that+solve+real+problems;Building+NeuroShell+%E2%80%94+a+Linux-first+AI+assistant;End-to-end+ML+%3A+data+%E2%86%92+model+%E2%86%92+product;AI+%26+ML+Engineer+%7C+LLMs+%E2%80%A2+RAG+%E2%80%A2+ML;Open+to+AI+%2F+ML+internships" alt="Typing SVG" />
   </a>
 </p>
 
-<br>
+<p align="center">
+  <a href="https://linkedin.com/in/keerthi-n-6402172b3/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://raw.githubusercontent.com/keerthi-180205/resume/main/Keerthi_N_Resume.pdf"><img src="https://img.shields.io/badge/Resume-View-2ea44f?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
+  <a href="https://youtube.com/@codingkannadiga"><img src="https://img.shields.io/badge/YouTube-Coding%20Kannadiga-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=keerthi-180205&label=Profile%20views&color=36BCF7&style=for-the-badge" />
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+```python
+class Keerthi:
+    role       = "AI & ML Engineer"
+    building   = ["NeuroShell", "EvalLens", "TriageBot", "BoloLekka"]
+    focus      = ["Artificial Intelligence", "Machine Learning", "LLMs & RAG", "System Design"]
+    learning   = ["Deep Learning", "Scalable AI Systems"]
+    looking_for = "AI / ML Engineering Internship"
+    fun_fact   = "I prefer building from scratch over hiding behind frameworks"
+```
+
+- 🧠 I like taking an idea all the way from **raw data → model → working product**
+- 💬 Ask me about **RAG, LLM evaluation, local LLMs (Ollama), pgvector, or end-to-end ML pipelines**
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/keerthi-180205/neuroshell">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=keerthi-180205&repo=neuroshell&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/keerthi-180205/evallens">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=keerthi-180205&repo=evallens&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+### 🧠 [NeuroShell](https://github.com/keerthi-180205/neuroshell) — Linux-first personal AI assistant
+> *Understand Me → Control My Computer → Help Me Accomplish My Goals*
+
+- 💬 Conversation with **explicit long-term memory** and **RAG over personal knowledge**
+- 🛠️ **Safe tool calling** and read-only Linux system awareness
+- 🎙️ **Voice in & out** with faster-whisper and Piper — fully local with Ollama
+- 🧩 Provider-agnostic design: **no LangChain, no framework lock-in**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Whisper](https://img.shields.io/badge/faster--whisper-412991?style=flat-square&logo=openai&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+### 🔍 [EvalLens](https://github.com/keerthi-180205/evallens) — a lens on your LLM app's quality *(🚧 in development)*
+> LLM evaluation and observability service with a Python SDK, eval suites, and a CI regression gate.
+
+- 📡 Tiny **Python SDK** logs every LLM call (prompt, response, latency, tokens, cost) to a **FastAPI** backend with API-key auth and rate limiting
+- 🧪 Eval suites on a golden dataset: **retrieval hit rate@k**, **LLM-as-judge faithfulness**, and run-vs-run comparisons
+- 📊 **Streamlit dashboard** for traces, eval scores and regressions
+- 🚦 **GitHub Actions** gate that fails the build when scores drop
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
+## 🛠️ More Projects
+
+### 🏠 Real Estate ML Platform — price prediction, NLP search & recommendations
+
+- 📈 **Price prediction** and **market trend forecasting**
+- 🔎 **Natural-language property search** and personalised recommendations
+- 🤖 **LLM-powered chatbot** that answers questions over listings
+- 🗺️ Scales city → state → Indian metros on a **data-agnostic architecture** (retrain, don't rewrite)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/ML-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LLM](https://img.shields.io/badge/LLM%20Integration-10A37F?style=flat-square&logo=openai&logoColor=white)
+
+### 🎫 [TriageBot](https://github.com/keerthi-180205/triagebot) *(🚧 currently building)*
+
+### 🛒 BoloLekka — WhatsApp voice assistant for small shop owners *(🚧 in progress)*
+
+- 🗣️ Shop owners **speak in Kannada** to track credit (*lekka*), sales and reminders on WhatsApp
+- 🧮 Day-end sales totals without any app to install
+
+---
 
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,mysql,tensorflow,git,github,html,css,js" />
+  <img src="https://skillicons.dev/icons?i=python,java,mysql,postgres,tensorflow,linux,git,github,html,css,js&perline=11" />
 </p>
 
-<br>
-
-## 🌟 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 NeuroShell
-**Linux-first personal AI assistant — open source**
-
-Built in three stages: *Understand Me → Control My Computer → Help Me Accomplish My Goals*. V1 focuses on conversation, explicit long-term memory, RAG over personal knowledge, safe tool calling, read-only Linux system awareness, and voice I/O — all behind provider-agnostic interfaces (no LangChain, no framework lock-in).
-
-`Python` `PostgreSQL + pgvector` `Ollama` `faster-whisper` `Piper`
-
-[![Repo](https://img.shields.io/badge/Repo-neuroshell-8A2BE2?style=for-the-badge&logo=github)](https://github.com/keerthi-180205/neuroshell)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏠 Real Estate ML Platform
-**End-to-end ML product — price prediction, NLP search & recommendations**
-
-Covers price prediction, natural-language property search, recommendations, market trend forecasting, and an LLM-powered chatbot over listings. Built in three scaling stages — single city → state → major Indian metros — on a data-agnostic architecture so later stages retrain rather than rewrite.
-
-`Python` `ML/NLP` `Transformers` `LLM Integration`
-
-[![Repo](https://img.shields.io/badge/Repo-real--estate--ml-0e75b6?style=for-the-badge&logo=github)](https://github.com/keerthi-180205)
-
-</td>
-</tr>
-</table>
-
-<br>
-
-## 📈 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=keerthi-180205&show_icons=true&theme=tokyonight" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=keerthi-180205&theme=tokyonight" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-informational?style=flat-square&color=0e75b6" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-informational?style=flat-square&color=0e75b6" />
+  <img src="https://img.shields.io/badge/Generative%20AI-informational?style=flat-square&color=0e75b6" />
+  <img src="https://img.shields.io/badge/NLP-informational?style=flat-square&color=0e75b6" />
+  <img src="https://img.shields.io/badge/RAG-informational?style=flat-square&color=0e75b6" />
+  <img src="https://img.shields.io/badge/LLMs-informational?style=flat-square&color=0e75b6" />
+  <img src="https://img.shields.io/badge/Pandas-informational?style=flat-square&color=0e75b6" />
+  <img src="https://img.shields.io/badge/NumPy-informational?style=flat-square&color=0e75b6" />
+  <img src="https://img.shields.io/badge/LLM%20Evaluation-informational?style=flat-square&color=0e75b6" />
+  <img src="https://img.shields.io/badge/MLOps-informational?style=flat-square&color=0e75b6" />
+  <img src="https://img.shields.io/badge/Vector%20DBs-informational?style=flat-square&color=0e75b6" />
 </p>
 
-<br>
+---
 
-## 📊 Contribution Graph
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=keerthi-180205&theme=tokyo-night" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=keerthi-180205&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keerthi-180205&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
 </p>
 
-<br>
-
-## 🎯 Current Goals
-
-- 🚀 Contribute actively to **Open Source (SSOC)**
-- 🧠 Ship **NeuroShell** and the **real estate ML platform** as production-level systems
-- 💼 Secure an **ML/Data Science Internship**
-
-<br>
-
-## 🌐 Connect With Me
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=keerthi-180205&theme=tokyonight&hide_border=true" />
+</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/keerthi-n-6402172b3/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/keerthi-180205">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://youtube.com/@codingkannadiga">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=keerthi-180205&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+---
+
+## 🎯 Currently
+
+- 🔨 Currently building **TriageBot** and **EvalLens**
+- 🚢 Shipping **NeuroShell v1** to production quality
+- 💼 Looking for an **AI / ML Engineering internship** — let's talk!
+
+<p align="center">
+  <i>⭐ If you find a project useful, a star helps more people discover it!</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" />
 </p>
