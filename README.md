@@ -26,7 +26,7 @@ class Keerthi:
     building    = ["NeuroShell", "EvalLens", "TriageBot", "BoloLekka"]
     focus       = ["Artificial Intelligence", "Machine Learning", "LLMs & RAG", "System Design"]
     learning    = ["Deep Learning", "Scalable AI Systems"]
-    looking_for = "AI / ML Engineering Internship"
+    looking_for = "AI / ML Opportunities"
     fun_fact    = "I prefer building from scratch over hiding behind frameworks"
 ```
 
