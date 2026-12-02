@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Keerthi%20N&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=AI%20%26%20ML%20Engineer%20%7C%20RAG%20%7C%20LLM%20Evaluation%20%7C%20MLOps&descSize=18&descAlignY=58&animation=fadeIn" alt="Keerthi N banner" width="100%">
+  <img src="./assets/banner.svg" alt="Keerthi N, AI and ML Engineer" width="100%">
 </p>
 
 <p align="center">
@@ -133,5 +133,5 @@ XGBoost price model on 3,554 listings, calibrated price ranges, six analytics vi
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" alt="" width="100%">
+  <img src="./assets/footer.svg" alt="" width="100%">
 </p>
