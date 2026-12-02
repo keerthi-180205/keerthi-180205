@@ -1,22 +1,25 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Keerthi%20N&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=AI%20%26%20ML%20Engineer%20%7C%20RAG%20%7C%20LLM%20Evaluation%20%7C%20MLOps&descSize=18&descAlignY=58&animation=fadeIn" alt="Keerthi N banner" width="100%">
+</p>
 
-# Keerthi N
+<p align="center">
+  <a href="https://talk-to-me-nu.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=620&lines=Open+to+AI+%2F+ML+internships;Building+RAG+and+retrieval+systems;Measuring+every+model+I+ship" alt="Typing intro">
+  </a>
+</p>
 
-**AI / ML Engineer · RAG & Retrieval · LLM Evaluation · MLOps**
+<p align="center">
+  <a href="https://www.linkedin.com/in/keerthi-n-tech"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:keerthin180205@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://talk-to-me-nu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://github.com/keerthi-180205/resume"><img src="https://img.shields.io/badge/Resume-View-2E7D32?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"></a>
+  <a href="https://www.youtube.com/@codingkannadiga-18"><img src="https://img.shields.io/badge/YouTube-Coding%20Kannadiga-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://leetcode.com/u/_keerthi-spec/"><img src="https://img.shields.io/badge/LeetCode-140%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+</p>
 
-Final-year Computer Science student (2027) and Edge AI intern in Bengaluru.<br>
-I build AI systems end to end and measure them with evaluations I write myself.
-
-<a href="https://www.linkedin.com/in/keerthi-n-tech"><img src="https://img.shields.io/badge/LinkedIn-keerthi--n--tech-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:keerthin180205@gmail.com"><img src="https://img.shields.io/badge/Email-keerthin180205%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://talk-to-me-nu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-talk--to--me-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="https://github.com/keerthi-180205/resume"><img src="https://img.shields.io/badge/Resume-View-4B5563?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume"></a>
-<a href="https://www.youtube.com/@codingkannadiga-18"><img src="https://img.shields.io/badge/YouTube-Coding%20Kannadiga-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-<a href="https://leetcode.com/u/_keerthi-spec/"><img src="https://img.shields.io/badge/LeetCode-140%20solved-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-
-<img src="https://img.shields.io/badge/Open%20to-AI%2FML%20internships-2E7D32?style=flat-square" alt="Open to AI/ML internships">
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=keerthi-180205&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" alt="Profile views">
+</p>
 
 ---
 
@@ -115,23 +118,20 @@ XGBoost price model on 3,554 listings, calibrated price ranges, six analytics vi
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/keerthi-180205/keerthi-180205/main/profile-summary-card-output/default/0-profile-details.svg" alt="Profile details and contribution graph" width="100%">
+  <img src="https://raw.githubusercontent.com/keerthi-180205/keerthi-180205/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details and contribution graph" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/keerthi-180205/keerthi-180205/main/profile-summary-card-output/default/3-stats.svg" alt="GitHub stats" height="170">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=keerthi-180205&theme=github-dark-blue&hide_border=true">
-    <img src="https://streak-stats.demolab.com?user=keerthi-180205&theme=default&hide_border=true" alt="Contribution streak" height="170">
-  </picture>
+  <img src="https://raw.githubusercontent.com/keerthi-180205/keerthi-180205/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="170">
+  <img src="https://streak-stats.demolab.com?user=keerthi-180205&theme=tokyonight&hide_border=true" alt="Contribution streak" height="170">
 </p>
 
 ---
 
-<div align="center">
+<p align="center">
+  <b>Open to AI / ML internships.</b> Reach me by <a href="mailto:keerthin180205@gmail.com">email</a> or on <a href="https://www.linkedin.com/in/keerthi-n-tech">LinkedIn</a>.
+</p>
 
-**Open to AI / ML internships.** The fastest way to reach me is [email](mailto:keerthin180205@gmail.com) or [LinkedIn](https://www.linkedin.com/in/keerthi-n-tech).
-
-<img src="https://komarev.com/ghpvc/?username=keerthi-180205&style=flat-square&color=4B5563&label=Profile+views" alt="Profile views">
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" alt="" width="100%">
+</p>
