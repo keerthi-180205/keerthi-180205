@@ -44,12 +44,29 @@ Estimates prices and recommends apartments using data from 3,554 listings. [Live
 
 ## Tech Stack
 
+**Languages & ML**
+
+![Python, Java, TypeScript, PyTorch, scikit-learn, and OpenCV](https://skillicons.dev/icons?i=python,java,ts,pytorch,sklearn,opencv&theme=dark)
+
+**Backend & data**
+
+![FastAPI, PostgreSQL, SQLite, Redis, MongoDB, and React](https://skillicons.dev/icons?i=fastapi,postgres,sqlite,redis,mongodb,react&theme=dark)
+
+**Cloud & delivery**
+
+![Docker, GitHub Actions, AWS, Vercel, Firebase, and Linux](https://skillicons.dev/icons?i=docker,githubactions,aws,vercel,firebase,linux&theme=dark)
+
+<details>
+<summary>Full list of tools and methods</summary>
+
 - **Languages** · Python, Java, TypeScript
 - **Retrieval and LLMs** · Ollama, ChromaDB, pgvector, BM25, hybrid search, structured outputs, LLM evaluation
 - **Machine learning** · PyTorch, scikit-learn, XGBoost, OpenCV, Evidently, pandas, NumPy, Matplotlib, MLflow
 - **Backend and web** · FastAPI, OpenAPI, PostgreSQL, MySQL, SQLite, Redis, MongoDB, React, Streamlit
 - **Cloud and delivery** · Docker, GitHub Actions, AWS (S3, ECR, EC2), Vercel, Render, Firebase, Supabase
 - **Development tools** · Git, Linux, Windows Terminal, Anaconda, pytest
+
+</details>
 
 ## GitHub Stats & Activity
 
@@ -60,6 +77,14 @@ Estimates prices and recommends apartments using data from 3,554 listings. [Live
 </p>
 
 [Last 31 days · View full contribution history](https://github.com/keerthi-180205#contribution-activity)
+
+### Top Contributed Repositories
+
+<p align="center">
+  <a href="https://github.com/keerthi-180205#contribution-activity">
+    <img src="https://github-contributor-stats.vercel.app/api?username=keerthi-180205&amp;limit=5&amp;theme=dark&amp;combine_all_yearly_contributions=true" alt="Top five GitHub repositories by contributions from keerthi-180205" width="520">
+  </a>
+</p>
 
 <details>
 <summary>GitHub totals, streak, and repository languages</summary>
