@@ -44,29 +44,31 @@ Estimates prices and recommends apartments using data from 3,554 listings. [Live
 
 ## Tech Stack
 
-**Languages & ML**
+**Machine Learning & Computer Vision**
 
-![Python, Java, TypeScript, PyTorch, scikit-learn, and OpenCV](https://skillicons.dev/icons?i=python,java,ts,pytorch,sklearn,opencv&theme=dark)
+![Python, PyTorch, scikit-learn, and OpenCV](https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv&theme=dark)
 
-**Backend & data**
+![XGBoost](https://img.shields.io/badge/XGBoost-161B22?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy) ![pandas](https://img.shields.io/badge/pandas-161B22?style=flat-square&logo=pandas) ![Jupyter](https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter)
 
-![FastAPI, PostgreSQL, SQLite, Redis, MongoDB, and React](https://skillicons.dev/icons?i=fastapi,postgres,sqlite,redis,mongodb,react&theme=dark)
+**LLMs & Retrieval**
 
-**Cloud & delivery**
+![Ollama](https://img.shields.io/badge/Ollama-161B22?style=flat-square&logo=ollama) ![ChromaDB](https://img.shields.io/badge/ChromaDB-161B22?style=flat-square) ![pgvector](https://img.shields.io/badge/pgvector-161B22?style=flat-square&logo=postgresql)
 
-![Docker, GitHub Actions, AWS, Vercel, Firebase, and Linux](https://skillicons.dev/icons?i=docker,githubactions,aws,vercel,firebase,linux&theme=dark)
+Hybrid search (BM25 + vectors) · LLM evaluation · Structured outputs
 
-<details>
-<summary>Full list of tools and methods</summary>
+**MLOps & Model Serving**
 
-- **Languages** · Python, Java, TypeScript
-- **Retrieval and LLMs** · Ollama, ChromaDB, pgvector, BM25, hybrid search, structured outputs, LLM evaluation
-- **Machine learning** · PyTorch, scikit-learn, XGBoost, OpenCV, Evidently, pandas, NumPy, Matplotlib, MLflow
-- **Backend and web** · FastAPI, OpenAPI, PostgreSQL, MySQL, SQLite, Redis, MongoDB, React, Streamlit
-- **Cloud and delivery** · Docker, GitHub Actions, AWS (S3, ECR, EC2), Vercel, Render, Firebase, Supabase
-- **Development tools** · Git, Linux, Windows Terminal, Anaconda, pytest
+![Docker, AWS, and GitHub Actions](https://skillicons.dev/icons?i=docker,aws,githubactions&theme=dark)
 
-</details>
+![MLflow](https://img.shields.io/badge/MLflow-161B22?style=flat-square&logo=mlflow) ![Evidently](https://img.shields.io/badge/Evidently-161B22?style=flat-square)
+
+Drift monitoring · Automated retraining · Model evaluation
+
+**Backend & Databases**
+
+![FastAPI, PostgreSQL, SQLite, Redis, MongoDB, and MySQL](https://skillicons.dev/icons?i=fastapi,postgres,sqlite,redis,mongodb,mysql&theme=dark)
+
+![Supabase](https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase) ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase) ![OpenAPI](https://img.shields.io/badge/OpenAPI-161B22?style=flat-square&logo=openapiinitiative)
 
 ## GitHub Stats & Activity
 
@@ -78,13 +80,16 @@ Estimates prices and recommends apartments using data from 3,554 listings. [Live
 
 [Last 31 days · View full contribution history](https://github.com/keerthi-180205#contribution-activity)
 
-### Top Contributed Repositories
+### Selected Repository Work
 
-<p align="center">
-  <a href="https://github.com/keerthi-180205#contribution-activity">
-    <img src="https://github-contributor-stats.vercel.app/api?username=keerthi-180205&amp;limit=5&amp;theme=dark&amp;combine_all_yearly_contributions=true" alt="Top five GitHub repositories by contributions from keerthi-180205" width="520">
-  </a>
-</p>
+| Repository | Contribution |
+| --- | --- |
+| [**LectureLens**](https://github.com/keerthi-180205/LectureLens) | Built and evaluated hybrid retrieval for a local RAG tutor. |
+| [**Vehicle Insurance Data Pipeline**](https://github.com/keerthi-180205/vehicle-insurance-data-pipeline) | Built drift detection and automated model retraining. |
+| [**Gurgaon Real Estate Hub**](https://github.com/keerthi-180205/real-estate-integellence-system) | Built price prediction, calibrated ranges, and an apartment recommender. |
+| [**TriageBot**](https://github.com/keerthi-180205/triagebot) | Built webhook verification and duplicate-safe issue processing. |
+
+[View GitHub contribution activity](https://github.com/keerthi-180205#contribution-activity)
 
 <details>
 <summary>GitHub totals, streak, and repository languages</summary>
