@@ -13,10 +13,17 @@
   <a href="https://talk-to-me-nu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-036982?style=flat-square" alt="Portfolio"></a>
   <a href="https://github.com/keerthi-180205/resume"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-30363D?style=flat-square" alt="Résumé"></a>
   <a href="https://www.linkedin.com/in/keerthi-n-tech"><img src="https://img.shields.io/badge/LinkedIn-30363D?style=flat-square" alt="LinkedIn"></a>
-  <a href="mailto:keerthin180205@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat-square" alt="Email"></a>
+  <a href="mailto:keerthi.narayan1980@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat-square" alt="Email"></a>
 </p>
 
-I build retrieval systems and evaluate how they perform. I'm an **Edge AI Intern at ProEmbysis** in Bengaluru, where I built a CNN and OpenCV classifier that achieved **90%+ accuracy** across four PCB variants. I'm pursuing a B.E. in Computer Science at Maharaja Institute of Technology, Mysore, and I'm **open to AI/ML internships**.
+## About Me
+
+I'm an **Edge AI Intern at ProEmbysis** in Bengaluru and a B.E. Computer Science student at **Maharaja Institute of Technology, Mysore**. At ProEmbysis, I built a CNN and OpenCV classifier that achieved **90%+ accuracy** across four PCB variants.
+
+- **Building** [LectureLens](https://github.com/keerthi-180205/LectureLens), a local RAG tutor, and [TriageBot](https://github.com/keerthi-180205/triagebot), a GitHub issue automation backend.
+- **Learning** backend engineering, AI agent orchestration, system design, and networking. I'm interested in exchanging feedback on AI engineering.
+- **Open to** AI/ML internships and open-source collaboration on RAG systems, LLM applications, and AI agents.
+- **Find me on** [YouTube](https://www.youtube.com/@codingkannadiga-18) · [Discord](https://discord.gg/keerthin1802) · [Instagram](https://instagram.com/18_keerthi_n_02)
 
 ## Featured Projects
 
@@ -39,11 +46,12 @@ Estimates prices and recommends apartments using data from 3,554 listings. [Live
 
 - **Languages** · Python, Java, TypeScript
 - **Retrieval and LLMs** · Ollama, ChromaDB, pgvector, BM25, hybrid search, structured outputs, LLM evaluation
-- **Machine learning** · PyTorch, scikit-learn, XGBoost, OpenCV, Evidently, pandas, NumPy
-- **Backend and web** · FastAPI, PostgreSQL, SQLite, Redis, MongoDB, React
-- **Cloud and delivery** · Docker, GitHub Actions, AWS (S3, ECR, EC2), Linux, Git, pytest
+- **Machine learning** · PyTorch, scikit-learn, XGBoost, OpenCV, Evidently, pandas, NumPy, Matplotlib, MLflow
+- **Backend and web** · FastAPI, OpenAPI, PostgreSQL, MySQL, SQLite, Redis, MongoDB, React, Streamlit
+- **Cloud and delivery** · Docker, GitHub Actions, AWS (S3, ECR, EC2), Vercel, Render, Firebase, Supabase
+- **Development tools** · Git, Linux, Windows Terminal, Anaconda, pytest
 
-## GitHub Activity
+## GitHub Stats & Activity
 
 <p>
   <a href="https://github.com/keerthi-180205#contribution-activity">
@@ -52,6 +60,17 @@ Estimates prices and recommends apartments using data from 3,554 listings. [Live
 </p>
 
 [Last 31 days · View full contribution history](https://github.com/keerthi-180205#contribution-activity)
+
+<details>
+<summary>GitHub totals, streak, and repository languages</summary>
+
+![GitHub totals for keerthi-180205](https://github-readme-stats.shion.dev/api?username=keerthi-180205&include_all_commits=true&count_private=false&bg_color=161b22&title_color=58c7e8&text_color=c9d1d9&icon_color=58c7e8&hide_border=true&show_icons=true)
+
+![GitHub contribution streak for keerthi-180205](https://streak-stats.demolab.com/?user=keerthi-180205&background=161b22&ring=58c7e8&fire=58c7e8&currStreakLabel=58c7e8&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=9aa9b5&hide_border=true)
+
+![Languages by repository code for keerthi-180205](https://github-readme-stats.shion.dev/api/top-langs/?username=keerthi-180205&layout=compact&bg_color=161b22&title_color=58c7e8&text_color=c9d1d9&hide_border=true)
+
+</details>
 
 ## More Work
 
