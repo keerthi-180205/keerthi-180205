@@ -35,6 +35,14 @@ Detects drift, retrains the insurance response model, and promotes it only when 
 Estimates prices and recommends apartments using data from 3,554 listings. [Live demo](https://gurgaon-estate-hub.vercel.app/)  
 **R² of 0.92 on log prices**, with calibrated ranges that increased price-range coverage from 61% to 82%.
 
+## Tech Stack
+
+- **Languages** · Python, Java, TypeScript
+- **Retrieval and LLMs** · Ollama, ChromaDB, pgvector, BM25, hybrid search, structured outputs, LLM evaluation
+- **Machine learning** · PyTorch, scikit-learn, XGBoost, OpenCV, Evidently, pandas, NumPy
+- **Backend and web** · FastAPI, PostgreSQL, SQLite, Redis, MongoDB, React
+- **Cloud and delivery** · Docker, GitHub Actions, AWS (S3, ECR, EC2), Linux, Git, pytest
+
 ## GitHub Activity
 
 <p>
@@ -44,12 +52,6 @@ Estimates prices and recommends apartments using data from 3,554 listings. [Live
 </p>
 
 [Last 31 days · View full contribution history](https://github.com/keerthi-180205#contribution-activity)
-
-## Technical Toolkit
-
-- **Retrieval and LLMs** · Hybrid search, Ollama, ChromaDB, pgvector, LLM evaluation
-- **Machine learning** · PyTorch, scikit-learn, XGBoost, OpenCV, Evidently
-- **Backend and delivery** · FastAPI, PostgreSQL, Redis, Docker, GitHub Actions, AWS
 
 ## More Work
 
