@@ -1,18 +1,22 @@
-<h1 align="center">Keerthi N</h1>
-
 <p align="center">
-  <strong>AI &amp; ML Engineer</strong><br>
-  Retrieval-augmented generation · LLM evaluation · Edge AI
+  <img src="./assets/banner.svg" alt="Keerthi N · AI &amp; ML Engineer" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://talk-to-me-nu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-253B80?style=flat-square" alt="Portfolio"></a>
-  <a href="https://github.com/keerthi-180205/resume"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-253B80?style=flat-square" alt="Résumé"></a>
-  <a href="https://www.linkedin.com/in/keerthi-n-tech"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn"></a>
-  <a href="mailto:keerthin180205@gmail.com"><img src="https://img.shields.io/badge/Email-253B80?style=flat-square" alt="Email"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;weight=600&amp;duration=2700&amp;pause=1200&amp;color=7DCFFF&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=48&amp;lines=Building+RAG+and+retrieval+systems;Evaluating+LLMs;Deploying+ML+at+the+edge">
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;weight=600&amp;duration=2700&amp;pause=1200&amp;color=1D4ED8&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=48&amp;lines=Building+RAG+and+retrieval+systems;Evaluating+LLMs;Deploying+ML+at+the+edge" alt="Building RAG and retrieval systems, evaluating LLMs, and deploying ML at the edge" width="520">
+  </picture>
 </p>
 
-I'm an **Edge AI Intern at ProEmbysis** in Bengaluru (since August 2026) and a B.E. Computer Science student at **Maharaja Institute of Technology, Mysore** (2023–2027). At ProEmbysis, I built a CNN and OpenCV classifier that achieved **90%+ accuracy** across four PCB variants.
+<p align="center">
+  <a href="https://talk-to-me-nu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-253B80?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://github.com/keerthi-180205/resume"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-253B80?style=for-the-badge" alt="Résumé"></a>
+  <a href="https://www.linkedin.com/in/keerthi-n-tech"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:keerthin180205@gmail.com"><img src="https://img.shields.io/badge/Email-253B80?style=for-the-badge" alt="Email"></a>
+</p>
+
+I'm an **Machine Vision Intern at ProEmbysis** in Bengaluru (since August 2026) and a B.E. Computer Science student at **Maharaja Institute of Technology, Mysore** (2023–2027). At ProEmbysis, I built a CNN and OpenCV classifier that achieved **90%+ accuracy** across four PCB variants.
 
 I'm open to **AI/ML internships** focused on retrieval, model evaluation, and ML pipelines.
 
@@ -50,9 +54,21 @@ Building a GitHub App backend that verifies webhook signatures, queues deliverie
 
 ## GitHub Stats
 
-<picture>
-  <img src="https://raw.githubusercontent.com/keerthi-180205/keerthi-180205/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub profile summary and contribution trends for keerthi-180205" width="100%">
-</picture>
+### Daily contributions · Last 31 days
+
+<p align="center">
+  <a href="https://github.com/keerthi-180205#contribution-activity">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=keerthi-180205&amp;theme=tokyo-night&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;radius=12&amp;days=31" alt="Line graph of daily GitHub contributions for keerthi-180205 over the past 31 days" width="100%">
+  </a>
+</p>
+
+### Profile summary
+
+<p align="center">
+  <a href="https://github.com/keerthi-180205">
+    <img src="https://raw.githubusercontent.com/keerthi-180205/keerthi-180205/main/profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub profile summary and longer-term contribution trends for keerthi-180205" width="100%">
+  </a>
+</p>
 
 [Live contribution calendar and activity](https://github.com/keerthi-180205#contribution-activity) · [Public repositories](https://github.com/keerthi-180205?tab=repositories)
 
@@ -71,3 +87,7 @@ Building a GitHub App backend that verifies webhook signatures, queues deliverie
 - [GetLekka](https://github.com/keerthi-180205/getlekka-dost-ai) · Kannada-first WhatsApp voice prototype for tracking shop credit and daily sales.
 
 I teach programming and ML in Kannada and English on [Coding Kannadiga](https://www.youtube.com/@codingkannadiga-18). I also practice on [LeetCode](https://leetcode.com/u/_keerthi-spec/).
+
+<p align="center">
+  <img src="./assets/footer.svg" alt="" width="100%">
+</p>
