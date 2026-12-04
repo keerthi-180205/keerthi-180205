@@ -78,8 +78,6 @@ Drift monitoring · Automated retraining · Model evaluation
   </a>
 </p>
 
-[Last 31 days · View full contribution history](https://github.com/keerthi-180205#contribution-activity)
-
 ### Selected Repository Work
 
 | Repository | Contribution |
