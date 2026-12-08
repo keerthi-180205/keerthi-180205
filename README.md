@@ -41,6 +41,8 @@ I'm **Keerthi N**, an **AI/ML Intern at ProEmbysis**, Bengaluru, and a final-yea
 <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white">
 <img src="https://img.shields.io/badge/Hybrid_Search-0E7C86?style=for-the-badge">
 <img src="https://img.shields.io/badge/LLM_Evaluation-6E40C9?style=for-the-badge">
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white">
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
 
 **Backend & Databases**
 <br>
@@ -65,9 +67,9 @@ I'm **Keerthi N**, an **AI/ML Intern at ProEmbysis**, Bengaluru, and a final-yea
 | Project | What it does | Result |
 | --- | --- | --- |
 | 🎓 **[LectureLens](https://github.com/keerthi-180205/LectureLens)** | Local RAG tutor for YouTube courses with timestamped sources, on a 4 GB GPU | Correct lesson first on **20/20** covered questions (vector-only: 17/20) |
+| 🤖 **[TriageBot](https://github.com/keerthi-180205/triagebot)** | LangGraph agent that labels and replies to GitHub issues: signed webhooks, queue worker, code search, Docker | **89% accuracy** on 56 held-out issues (always guessing `bug`: 62%) |
 | 🔁 **[Drift-Aware MLOps Pipeline](https://github.com/keerthi-180205/vehicle-insurance-data-pipeline)** | Detects drift, retrains, promotes the model only if F1 improves | **0.85 ROC-AUC**, **80% recall** on a 95K-row test set |
 | 🏙️ **[Gurgaon Real Estate Hub](https://github.com/keerthi-180205/real-estate-integellence-system)** · [Live](https://gurgaon-estate-hub.vercel.app/) | Price predictor + apartment recommender, 3,554 listings | **R² 0.92** (log price), price-range coverage **61% → 82%** |
-| 🤖 **[TriageBot](https://github.com/keerthi-180205/triagebot)** *(in progress)* | GitHub issue automation: signed webhooks, queue worker, duplicate-safe processing | Adding LLM triage step |
 
 `keerthi@github:~$ ./analytics --overview`
 
