@@ -207,7 +207,36 @@ def render(d):
             f'<g font-family="{FONT}">{"".join(body)}</g></svg>')
 
 
+BADGES = {  # saved into assets/badges/ so the README never depends on GitHub's image proxy
+    "portfolio": "Portfolio-1F3A5F?style=for-the-badge&logo=googlechrome&logoColor=white",
+    "resume": "Resume-1F3A5F?style=for-the-badge&logo=readthedocs&logoColor=white",
+    "linkedin": "LinkedIn-1F3A5F?style=for-the-badge&logo=linkedin&logoColor=white",
+    "email": "Email-1F3A5F?style=for-the-badge&logo=gmail&logoColor=white",
+    "youtube": "YouTube-1F3A5F?style=for-the-badge&logo=youtube&logoColor=white",
+    "leetcode": "LeetCode-1F3A5F?style=for-the-badge&logo=leetcode&logoColor=white",
+    "discord": "Discord-1F3A5F?style=for-the-badge&logo=discord&logoColor=white",
+    "instagram": "Instagram-1F3A5F?style=for-the-badge&logo=instagram&logoColor=white",
+}
+
+
+def save_badges(folder="assets/badges"):
+    os.makedirs(folder, exist_ok=True)
+    for name, spec in BADGES.items():
+        req = urllib.request.Request("https://img.shields.io/badge/" + spec,
+                                     headers={"User-Agent": "profile-readme"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                svg = r.read()
+        except OSError as e:
+            print(f"badge {name} skipped: {e}")
+            continue
+        with open(f"{folder}/{name}.svg", "wb") as f:
+            f.write(svg)
+
+
 if __name__ == "__main__":
+    if "--sample" not in sys.argv:
+        save_badges()
     data = sample() if "--sample" in sys.argv else fetch()
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
     with open(OUT, "w") as f:
