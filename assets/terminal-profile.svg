@@ -31,7 +31,8 @@
     <text class="t" style="animation-delay:1.4s" x="36" y="144" font-size="14"><tspan fill="#56d364">keerthi@blr</tspan><tspan fill="#a7b5c2">:~$ </tspan><tspan fill="#f0f6fc">cat focus.txt</tspan></text>
     <text class="t" style="animation-delay:2.1s" x="36" y="166" fill="#79c0ff" font-size="14">RAG · LLM evals · MLOps</text>
     <text class="t" style="animation-delay:2.6s" x="36" y="194" font-size="14"><tspan fill="#56d364">keerthi@blr</tspan><tspan fill="#a7b5c2">:~$ </tspan><tspan fill="#f0f6fc">echo $STATUS</tspan></text>
-    <text class="t" style="animation-delay:3.3s" x="36" y="216" fill="#ffba76" font-size="14">open to AI/ML internships<tspan class="c" fill="#56d364"> ▋</tspan></text>
+    <text class="t" style="animation-delay:3.3s" x="36" y="216" fill="#ffba76" font-size="14">open to AI/ML opportunities</text>
+    <text class="t" style="animation-delay:3.9s" x="36" y="238" fill="#ffba76" font-size="14">&amp; collaborations<tspan class="c" fill="#56d364"> ▋</tspan></text>
     <text x="36" y="274" fill="#a7b5c2" font-size="12">Bengaluru · CSE 2027</text>
     <g fill="#0d1117" stroke="#26323e">
       <rect x="421" y="64" width="247" height="95" rx="6"/><rect x="683" y="64" width="247" height="95" rx="6"/>
