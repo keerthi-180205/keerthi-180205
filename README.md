@@ -9,10 +9,10 @@
 I'm **Keerthi N**, an **AI/ML Intern at ProEmbysis**, Bengaluru, and a final-year **B.E. Computer Science** student at **Maharaja Institute of Technology, Mysore** (2027). I build local RAG systems, evaluate LLMs honestly, and ship ML models as working apps.
 
 <p>
-  <a href="https://talk-to-me-nu.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F3A5F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://github.com/keerthi-180205/resume"><img src="https://img.shields.io/badge/Resume-1F3A5F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Résumé"></a>
-  <a href="https://www.linkedin.com/in/keerthi-n-tech"><img src="https://img.shields.io/badge/LinkedIn-1F3A5F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:keerthi.narayan1980@gmail.com"><img src="https://img.shields.io/badge/Email-1F3A5F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://talk-to-me-nu.vercel.app/"><img src="./assets/badges/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://github.com/keerthi-180205/resume"><img src="./assets/badges/resume.svg" alt="Resume"></a>
+  <a href="https://www.linkedin.com/in/keerthi-n-tech"><img src="./assets/badges/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:keerthi.narayan1980@gmail.com"><img src="./assets/badges/email.svg" alt="Email"></a>
 </p>
 
 🟢 Open to **AI/ML opportunities** and **open-source collaboration**.<br>
@@ -88,8 +88,8 @@ I'm **Keerthi N**, an **AI/ML Intern at ProEmbysis**, Bengaluru, and a final-yea
 I teach programming and ML in **Kannada and English** on my YouTube channel.
 
 <p>
-  <a href="https://www.youtube.com/@codingkannadiga-18"><img src="https://img.shields.io/badge/YouTube-1F3A5F?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://leetcode.com/u/_keerthi-spec/"><img src="https://img.shields.io/badge/LeetCode-1F3A5F?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-  <a href="https://discord.gg/keerthin1802"><img src="https://img.shields.io/badge/Discord-1F3A5F?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://instagram.com/18_keerthi_n_02"><img src="https://img.shields.io/badge/Instagram-1F3A5F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.youtube.com/@codingkannadiga-18"><img src="./assets/badges/youtube.svg" alt="YouTube"></a>
+  <a href="https://leetcode.com/u/_keerthi-spec/"><img src="./assets/badges/leetcode.svg" alt="LeetCode"></a>
+  <a href="https://discord.gg/keerthin1802"><img src="./assets/badges/discord.svg" alt="Discord"></a>
+  <a href="https://instagram.com/18_keerthi_n_02"><img src="./assets/badges/instagram.svg" alt="Instagram"></a>
 </p>
