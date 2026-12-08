@@ -15,7 +15,7 @@ I'm **Keerthi N**, an **AI/ML Intern at ProEmbysis**, Bengaluru, and a final-yea
   <a href="mailto:keerthi.narayan1980@gmail.com"><img src="https://img.shields.io/badge/Email-1F3A5F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-🟢 Open to **AI/ML internships**, **fresher roles** and **open-source collaboration**.<br>
+🟢 Open to **AI/ML opportunities** and **open-source collaboration**.<br>
 📚 Currently learning: backend engineering, agent orchestration, system design.
 
 `keerthi@github:~$ cat tech-stack.md`
