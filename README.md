@@ -82,7 +82,7 @@ I'm **Keerthi N**, an **AI/ML Intern at ProEmbysis**, Bengaluru, and a final-yea
 `keerthi@github:~$ ls side-projects/`
 
 - 🐧 **[NeuroShell](https://github.com/keerthi-180205/neuroshell)** · Local AI assistant for Linux with memory, note retrieval, and voice.
-- 📏 **[EvalLens](https://github.com/keerthi-180205/evallens)** · LLM evaluation SDK with benchmark suites and CI regression checks.
+- ☁️ **[DeployCue](https://github.com/keerthi-180205/DeployCue)** · Agentic System that automates the process of deploying software to a cloud server using AI workflows.
 - 🧾 **[GetLekka](https://github.com/keerthi-180205/getlekka-dost-ai)** · Kannada-first WhatsApp voice prototype for shop credit and daily sales.
 
 `keerthi@github:~$ cat community.md`
