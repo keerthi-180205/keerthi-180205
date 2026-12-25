@@ -69,7 +69,7 @@ I'm **Keerthi N**, an **AI/ML Intern at ProEmbSys Technologies Pvt Ltd**, Bengal
 | 🎓 **[LectureLens](https://github.com/keerthi-180205/LectureLens)** | Local RAG tutor for YouTube courses with timestamped sources, on a 4 GB GPU | Correct lesson first on **20/20** covered questions (vector-only: 17/20) |
 | 🤖 **[TriageBot](https://github.com/keerthi-180205/triagebot)** | LangGraph agent that labels and replies to GitHub issues: signed webhooks, queue worker, code search, Docker | **89% accuracy** on 56 held-out issues (always guessing `bug`: 62%) |
 | 🔁 **[Drift-Aware MLOps Pipeline](https://github.com/keerthi-180205/vehicle-insurance-data-pipeline)** | Detects drift, retrains, promotes the model only if F1 improves | **0.85 ROC-AUC**, **80% recall** on a 95K-row test set |
-| 🏙️ **[Gurgaon Real Estate Hub](https://github.com/keerthi-180205/real-estate-integellence-system)** · [Live](https://gurgaon-estate-hub.vercel.app/) | Price predictor + apartment recommender, 3,554 listings | **R² 0.92** (log price), price-range coverage **61% → 82%** |
+| 🏙️ **[Gurgaon Real Estate Hub](https://github.com/keerthi-180205/real-estate-intelligence-system)** · [Live](https://gurgaon-estate-hub.vercel.app/) | Price predictor + apartment recommender, 3,554 listings | **R² 0.92** (log price), price-range coverage **61% → 82%** |
 
 `keerthi@github:~$ ./analytics --overview`
 
