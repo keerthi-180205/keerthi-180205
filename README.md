@@ -6,7 +6,7 @@
 
 `keerthi@github:~$ cat about-me.md`
 
-I'm **Keerthi N**, an **AI/ML Intern at ProEmbysis**, Bengaluru, and a final-year **B.E. Computer Science** student at **Maharaja Institute of Technology, Mysore** (2027). I build local RAG systems, evaluate LLMs honestly, and ship ML models as working apps.
+I'm **Keerthi N**, an **AI/ML Intern at ProEmbSys Technologies Pvt Ltd**, Bengaluru, and a final-year **B.E. Computer Science** student at **Maharaja Institute of Technology, Mysore** (2027). I build local RAG systems, evaluate LLMs honestly, and ship ML models as working apps.
 
 <p>
   <a href="https://talk-to-me-nu.vercel.app/"><img src="./assets/badges/portfolio.svg" alt="Portfolio"></a>
